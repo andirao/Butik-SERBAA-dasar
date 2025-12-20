@@ -1,0 +1,95 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  overflow-y: auto;
+}
+
+body {
+  padding-top: 70px;
+}
+
+.navbar {
+  border-bottom: 5px solid #456882;
+  background-color: #1b3c53;
+  opacity: 90%;
+}
+
+.navbar-brand {
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 40px;
+}
+
+.kembali {
+  margin-left: 20px;
+  margin-top: 100px;
+}
+
+.kembali a {
+  color: black;
+}
+
+h3 {
+  margin-top: 20px;
+  font-family: "BBH Bogle", sans-serif;
+}
+
+h2 {
+  font-family: "Times New Roman", Times, serif;
+}
+
+.cartContainer {
+  width: 70%;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.img-fluid {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.daftarproduk {
+  padding-bottom: 40px;
+}
+
+.hargatotal {
+  width: 70%;
+  border-bottom: 1px solid black;
+  padding: 15px 15px;
+  font-size: 18px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.list-group {
+  border: 1px solid black;
+  border-radius: 5px;
+  width: 70%;
+}
+
+.list-group-item {
+  font-family: "Times New Roman", Times, serif;
+}
+
+.opsi {
+  float: right;
+  color: black;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.opsi:hover {
+  color: white;
+  border: 1px solid white;
+  background-color: black;
+}
+
+@media (max-width: 768px) {
+  .daftarproduk,
+  .metodebayar {
+    margin-left: 40px;
+  }
+}

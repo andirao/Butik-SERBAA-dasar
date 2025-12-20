@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="serbaa.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/feather-icons"></script>
+    <title>SERBAA</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Serbaa</a>
+        <div class="ms-auto d-flex align-items-center">
+            <a href="serbaa2.html" class="cart">
+                <i data-feather="shopping-cart"></i>
+                <span class="position-absolute translate-middle badge rounded-pill " id="clickBadge">0</span>
+            </a>
+        </div>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#about">About</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                More
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#lokasi">Location</a></li>
+                <li><a class="dropdown-item" href="#saran">Feedback</a></li>
+              </ul>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              <i data-feather="search"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <div
+      id="carouselExampleSlidesOnly"
+      class="carousel slide"
+      data-bs-ride="carousel"
+    >
+      <div class="carousel-inner">
+        <div class="layar carousel-item active">
+          <img src="img/gambar1.jpg" class="d-block w-100" alt="gambar1" />
+          <div class="carousel-text">
+            <h2>SERBAA</h2>
+            <p>"Discover your stylish vibe with us!"</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="img/gambar2.jpg" class="d-block w-100" alt="gambar2" />
+          <div class="carousel-text">
+            <h2>SERBAA</h2>
+            <p>"Discover your stylish vibe with us!"</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="img/gambar4.jpg" class="d-block w-100" alt="gambar4" />
+          <div class="carousel-text">
+            <h2>SERBAA</h2>
+            <p>"Discover your stylish vibe with us!"</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h1 id="about" class="text-center fw-bold">SEJAK 1998</h1>
+    <p class="sejak text-center">
+      "Sejak 1998, SERBAA menjadi sahabat gaya yang tumbuh bersama Anda,
+      merayakan setiap momen indah dengan koleksi yang penuh cerita."
+    </p>
+
+    <div id="cardCarousel" class="carousel slide" data-bs-ride="false">
+      <!-- data-bs-ride="false" agar tidak auto-slide, hanya manual via tombol -->
+      <div class="card01 carousel-inner">
+        <!-- Card 1 -->
+        <div class="card1 carousel-item active">
+          <div class="d-flex justify-content-center">
+            <div class="card" style="width: 18rem">
+              <img src="img/card1.jpg" class="card-img-top" alt="Card 1" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 1</h5>
+                <p class="card-text">
+                  Some quick example text for card 1. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary"
+                  onclick="addToCart(1,'Nama Produk','Harga Produk', 'img/card1.jpg')"><i data-feather="shopping-bag"></i
+                ></button>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem">
+              <img src="img/card1.jpg" class="card-img-top" alt="Card 1" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 1</h5>
+                <p class="card-text">
+                  Some quick example text for card 1. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary"
+                  onclick="addToCart(2,'Nama Produk','Harga Produk', 'img/card1.jpg')"><i data-feather="shopping-bag"></i
+                ></button>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem">
+              <img src="img/card1.jpg" class="card-img-top" alt="Card 1" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 1</h5>
+                <p class="card-text">
+                  Some quick example text for card 1. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary"
+                  onclick="addToCart(3,'Nama Produk','Harga Produk', 'img/card1.jpg')"><i data-feather="shopping-bag"></i
+                ></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="card1 carousel-item">
+          <div class="d-flex justify-content-center">
+            <div class="card" style="width: 18rem">
+              <img src="img/card1.jpg" class="card-img-top" alt="Card 2" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 2</h5>
+                <p class="card-text">
+                  Some quick example text for card 2. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary"
+                  onclick="addToCart(4,'Nama Produk','Harga Produk', 'img/card1.jpg')"><i data-feather="shopping-bag"></i
+                ></button>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem">
+              <img src="img/card1.jpg" class="card-img-top" alt="Card 1" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 2</h5>
+                <p class="card-text">
+                  Some quick example text for card 2. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary"
+                  onclick="addToCart(5,'Nama Produk','Harga Produk', 'img/card1.jpg')"><i data-feather="shopping-bag"></i
+                ></button>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem">
+              <img src="img/card1.jpg" class="card-img-top" alt="Card 1" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 2</h5>
+                <p class="card-text">
+                  Some quick example text for card 2. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary"
+                  onclick="addToCart(6,'Nama Produk','Harga Produk', 'img/card1.jpg')"><i data-feather="shopping-bag"></i
+                ></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="card1 carousel-item">
+          <div class="d-flex justify-content-center">
+            <div class="d-flex justify-content-center">
+              <div class="card" style="width: 18rem">
+                <img src="img/card1.jpg" class="card-img-top" alt="Card 3" />
+                <div class="card-body">
+                  <h5 class="card-title">Card Title 3</h5>
+                  <p class="card-text">
+                    Some quick example text for card 3. This is a description.
+                  </p>
+                  <button class="shoppingButton btn btn-primary"
+                  onclick="addToCart(7,'Nama Produk','Harga Produk', 'img/card1.jpg')"><i data-feather="shopping-bag"></i
+                ></button>
+                </div>
+              </div>
+              <div class="card" style="width: 18rem">
+                <img src="img/card1.jpg" class="card-img-top" alt="Card 1" />
+                <div class="card-body">
+                  <h5 class="card-title">Card Title 3</h5>
+                  <p class="card-text">
+                    Some quick example text for card 3. This is a description.
+                  </p>
+                  <button class="shoppingButton btn btn-primary"
+                  onclick="addToCart(8,'Nama Produk','Harga Produk', 'img/card1.jpg')"><i data-feather="shopping-bag"></i
+                ></button>
+                </div>
+              </div>
+              <div class="card" style="width: 18rem">
+                <img src="img/card1.jpg" class="card-img-top" alt="Card 1" />
+                <div class="card-body">
+                  <h5 class="card-title">Card Title 3</h5>
+                  <p class="card-text">
+                    Some quick example text for card 3. This is a description.
+                  </p>
+                  <button class="shoppingButton btn btn-primary"
+                  onclick="addToCart(9,'Nama Produk','Harga Produk', 'img/card1.jpg')"></button><i data-feather="shopping-bag"></i
+                ></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Tombol Navigasi Manual (Prev/Next) -->
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#cardCarousel"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#cardCarousel"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <div id="cardCarousel2" class="carousel slide" data-bs-ride="false">
+      <!-- data-bs-ride="false" agar tidak auto-slide, hanya manual via tombol -->
+      <div class="card02 carousel-inner">
+        <!-- Card 1 -->
+        <div class="card2 carousel-item active">
+          <div class="d-flex justify-content-center">
+            <div class="card" style="width: 18rem">
+              <img src="img/card2.jpg" class="card-img-top" alt="Card 1" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 1</h5>
+                <p class="card-text">
+                  Some quick example text for card 1. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary" type="button"
+                  onclick="addToCart(10,'Nama Produk','Harga Produk', 'img/card2.jpg')"><i data-feather="shopping-bag"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem">
+              <img src="img/card2.jpg" class="card-img-top" alt="Card 1" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 1</h5>
+                <p class="card-text">
+                  Some quick example text for card 1. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary" type="button"
+                  onclick="addToCart(11,'Nama Produk','Harga Produk', 'img/card2.jpg')"><i data-feather="shopping-bag"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem">
+              <img src="img/card2.jpg" class="card-img-top" alt="Card 1" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 1</h5>
+                <p class="card-text">
+                  Some quick example text for card 1. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary" type="button"
+                  onclick="addToCart(12,'Nama Produk','Harga Produk', 'img/card2.jpg')"><i data-feather="shopping-bag"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="card2 carousel-item">
+          <div class="d-flex justify-content-center">
+            <div class="card" style="width: 18rem">
+              <img src="img/card2.jpg" class="card-img-top" alt="Card 2" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 2</h5>
+                <p class="card-text">
+                  Some quick example text for card 2. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary" type="button"
+                  onclick="addToCart(13,'Nama Produk','Harga Produk', 'img/card2.jpg')"><i data-feather="shopping-bag"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem">
+              <img src="img/card2.jpg" class="card-img-top" alt="Card 2" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 2</h5>
+                <p class="card-text">
+                  Some quick example text for card 2. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary" type="button"
+                  onclick="addToCart(14,'Nama Produk','Harga Produk', 'img/card2.jpg')"><i data-feather="shopping-bag"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem">
+              <img src="img/card2.jpg" class="card-img-top" alt="Card 2" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 2</h5>
+                <p class="card-text">
+                  Some quick example text for card 2. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary" type="button"
+                  onclick="addToCart(15,'Nama Produk','Harga Produk', 'img/card2.jpg')"><i data-feather="shopping-bag"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="card2 carousel-item">
+          <div class="d-flex justify-content-center">
+            <div class="d-flex justify-content-center">
+              <div class="card" style="width: 18rem">
+                <img src="img/card2.jpg" class="card-img-top" alt="Card 3" />
+                <div class="card-body">
+                  <h5 class="card-title">Card Title 3</h5>
+                  <p class="card-text">
+                    Some quick example text for card 3. This is a description.
+                  </p>
+                  <button class="shoppingButton btn btn-primary" type="button"
+                    onclick="addToCart(16,'Nama Produk','Harga Produk', 'img/card2.jpg')"><i data-feather="shopping-bag"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="card" style="width: 18rem">
+                <img src="img/card2.jpg" class="card-img-top" alt="Card 3" />
+                <div class="card-body">
+                  <h5 class="card-title">Card Title 3</h5>
+                  <p class="card-text">
+                    Some quick example text for card 3. This is a description.
+                  </p>
+                  <button class="shoppingButton btn btn-primary" type="button"
+                    onclick="addToCart(17,'Nama Produk','Harga Produk', 'img/card2.jpg')"><i data-feather="shopping-bag"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="card" style="width: 18rem">
+                <img src="img/card2.jpg" class="card-img-top" alt="Card 3" />
+                <div class="card-body">
+                  <h5 class="card-title">Card Title 3</h5>
+                  <p class="card-text">
+                    Some quick example text for card 3. This is a description.
+                  </p>
+                  <button class="shoppingButton btn btn-primary" type="button"
+                    onclick="addToCart(18,'Nama Produk','Harga Produk', 'img/card2.jpg')"><i data-feather="shopping-bag"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Tombol Navigasi Manual (Prev/Next) -->
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#cardCarousel2"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#cardCarousel2"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+  <div id="cardCarousel3" class="carousel slide" data-bs-ride="false">
+  <div class="card03 carousel-inner">
+        <!-- Card 1 -->
+        <div class="card1 carousel-item active">
+          <div class="d-flex justify-content-center">
+            <div class="card" style="width: 18rem">
+              <img src="img/card3.jpg" class="card-img-top" alt="Card 1" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 1</h5>
+                <p class="card-text">
+                  Some quick example text for card 1. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary" type="button"
+                  onclick="addToCart(19,'Nama Produk','Harga Produk', 'img/card3.jpg')"><i data-feather="shopping-bag"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem">
+              <img src="img/card3.jpg" class="card-img-top" alt="Card 1" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 1</h5>
+                <p class="card-text">
+                  Some quick example text for card 1. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary" type="button"
+                  onclick="addToCart(20,'Nama Produk','Harga Produk', 'img/card3.jpg')"><i data-feather="shopping-bag"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem">
+              <img src="img/card3.jpg" class="card-img-top" alt="Card 1" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 1</h5>
+                <p class="card-text">
+                  Some quick example text for card 1. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary" type="button"
+                  onclick="addToCart(21,'Nama Produk','Harga Produk', 'img/card3.jpg')"><i data-feather="shopping-bag"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="card2 carousel-item">
+          <div class="d-flex justify-content-center">
+            <div class="card" style="width: 18rem">
+              <img src="img/card3.jpg" class="card-img-top" alt="Card 2" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 2</h5>
+                <p class="card-text">
+                  Some quick example text for card 2. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary" type="button"
+                  onclick="addToCart(22,'Nama Produk','Harga Produk', 'img/card3.jpg')"><i data-feather="shopping-bag"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem">
+              <img src="img/card3.jpg" class="card-img-top" alt="Card 1" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 2</h5>
+                <p class="card-text">
+                  Some quick example text for card 2. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary" type="button"
+                  onclick="addToCart(23,'Nama Produk','Harga Produk', 'img/card3.jpg')"><i data-feather="shopping-bag"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem">
+              <img src="img/card3.jpg" class="card-img-top" alt="Card 1" />
+              <div class="card-body">
+                <h5 class="card-title">Card Title 2</h5>
+                <p class="card-text">
+                  Some quick example text for card 2. This is a description.
+                </p>
+                <button class="shoppingButton btn btn-primary" type="button"
+                  onclick="addToCart(24,'Nama Produk','Harga Produk', 'img/card3.jpg')"><i data-feather="shopping-bag"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="card3 carousel-item">
+          <div class="d-flex justify-content-center">
+            <div class="d-flex justify-content-center">
+              <div class="card" style="width: 18rem">
+                <img src="img/card3.jpg" class="card-img-top" alt="Card 3" />
+                <div class="card-body">
+                  <h5 class="card-title">Card Title 3</h5>
+                  <p class="card-text">
+                    Some quick example text for card 3. This is a description.
+                  </p>
+                  <button class="shoppingButton btn btn-primary" type="button"
+                    onclick="addToCart(25,'Nama Produk','Harga Produk', 'img/card3.jpg')"><i data-feather="shopping-bag"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="card" style="width: 18rem">
+                <img src="img/card3.jpg" class="card-img-top" alt="Card 1" />
+                <div class="card-body">
+                  <h5 class="card-title">Card Title 3</h5>
+                  <p class="card-text">
+                    Some quick example text for card 3. This is a description.
+                  </p>
+                  <button class="shoppingButton btn btn-primary" type="button"
+                    onclick="addToCart(26,'Nama Produk','Harga Produk', 'img/card3.jpg')"><i data-feather="shopping-bag"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="card" style="width: 18rem">
+                <img src="img/card3.jpg" class="card-img-top" alt="Card 1" />
+                <div class="card-body">
+                  <h5 class="card-title">Card Title 3</h5>
+                  <p class="card-text">
+                    Some quick example text for card 3. This is a description.
+                  </p>
+                  <button class="shoppingButton btn btn-primary" type="button"
+                    onclick="addToCart(27,'Nama Produk','Harga Produk', 'img/card3.jpg')"><i data-feather="shopping-bag"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Tombol Navigasi Manual (Prev/Next) -->
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#cardCarousel3"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#cardCarousel3"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="containerdisplay">
+      <div class="serbaatext text-center">
+        <img src="img/display1.png" />
+      </div>
+
+      <div class="serbaatext text-center">
+        <h1 class="serbaa">S</h1>
+        <h1 class="serbaa">T</h1>
+        <h1 class="serbaa">Y</h1>
+        <h1 class="serbaa">L</h1>
+        <h1 class="serbaa">I</h1>
+        <h1 class="serbaa">S</h1>
+        <h1 class="serbaa">H</h1>
+      </div>
+  
+      <div class="serbaatext text-center">
+        <img src="img/display2.png" />
+      </div>
+    </div>
+
+    <div class="container mt-5">
+      <h2 id="lokasi" class="lokasi text-center mb-4">Lokasi</h2>
+      <p class="text-center">
+        Kunjungi lokasi kami untuk pilihan koleksi lebih banyak!
+      </p>
+      <div class="kotak-lokasi row justify-content-center">
+        <div class="lokasinya col-md-6">
+          <!-- Ganti src dengan embed URL Google Maps yang sesuai -->
+
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537353153168!3d-37.816279742021665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0xf577d4a32f7b2b0!2sMelbourne%20Central!5e0!3m2!1sen!2sau!4v1633078471234!5m2!1sen!2sau"
+            width="100%"
+            height="300"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+          >
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Kotak Saran Kirim Email -->
+
+      <h2 class="saran text-center mb-4">Kotak Saran</h2>
+
+      <div id="saran" class="kotak-saran row justify-content-center">
+        <div class="sarannya col-md-10">
+          <form
+            action="mailto:info@contoh.com"
+            method="post"
+            enctype="text/plain"
+          >
+            <div class="mb-3">
+              <label for="name" class="form-label">Nama</label>
+
+              <input
+                type="text"
+                class="form-control"
+                id="name"
+                name="name"
+                placeholder="Name"
+                required
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+
+              <input
+                type="email"
+                class="form-control"
+                id="email"
+                name="email"
+                placeholder="Example@gmail.com"
+                required
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="subject" class="form-label">No. Tlp</label>
+
+              <input
+                type="text"
+                class="form-control"
+                id="subject"
+                name="subject"
+                placeholder="+62"
+                required
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Pesan Saran</label>
+
+              <textarea
+                class="form-control"
+                id="message"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Kirim Saran</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="socials">
+        <a href="#"><i data-feather="instagram"></i></a>
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="facebook"></i></a>
+        <a href="#"><i data-feather="mail"></i></a>
+        <a href="#"><i data-feather="phone"></i></a>
+      </div>
+      <div class="credit">
+        <p>Created by <a href="">Okta RA</a> | &copy; 2025.</p>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="serbaa.js"></script>
+  </body>
+</html>
