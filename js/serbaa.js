@@ -1,19 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
   feather.replace();
-
-  const buttons = document.querySelectorAll(".shoppingButton");
-  const badge = document.getElementById("clickBadge");
-
-  let count = 0;
-  badge.textContent = count;
-
-  buttons.forEach((button) => {
-    button.addEventListener("click", () => {
-      count++;
-      badge.textContent = count;
-      localStorage.setItem("cartCount", count);
-    });
-  });
+  updateBadge();
 });
 function addToCart(id, nama, harga, gambar) {
   let cart = JSON.parse(localStorage.getItem("cart")) || [];
@@ -31,9 +18,12 @@ function addToCart(id, nama, harga, gambar) {
 }
 
 function updateBadge() {
+  const badge = document.getElementById("clickBadge");
+  if (!badge) return;
   let cart = JSON.parse(localStorage.getItem("cart")) || [];
   let total = cart.reduce((sum, item) => sum + item.qty, 0);
-  document.getElementById("clickBadge").textContent = total;
+
+  badge.textContent = total;
 }
 
 updateBadge();

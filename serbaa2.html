@@ -14,7 +14,7 @@
       rel="stylesheet"
     />
     <script src="https://unpkg.com/feather-icons"></script>
-    <link rel="stylesheet" href="serbaa2.css" />
+    <link rel="stylesheet" href="css/serbaa2.css" />
     <title>Pembelian</title>
   </head>
   <body>
@@ -32,7 +32,7 @@
     <div class="daftarproduk container my-4">
       <h3 class="mb-4">Daftar Pembelian</h3>
       <div id="cartContainer" class="cartContainer row g-3"></div>
-      <div id="totalHarga"></div>
+      <div class="hargatotal" id="totalHarga"></div>
     </div>
 
     <div class="metodebayar container my-4">
@@ -44,19 +44,49 @@
           ></a>
         </li>
         <li class="list-group-item">
-          Transfer Bank (Virtual Account)<a href="#" class="opsi"
+          Transfer Bank (Virtual Account)<a id="btnTransfer" class="opsi"
             ><i data-feather="plus"></i
           ></a>
         </li>
+        <div id="transferBank"></div>
         <li class="list-group-item">
-          Gerai Minimarket<a href="#" class="opsi"
+          Gerai Minimarket<a id="btnTransfer2" class="opsi"
             ><i data-feather="plus"></i
           ></a>
         </li>
+        <div id="transferGerai"></div>
       </ul>
     </div>
 
-    <script src="serbaa2.js"></script>
+    <div class="ucapan">
+      <h2 class="text-center"><strong>Dari Kami</strong></h1>
+        <p class="text-center">"Thank you so much for choosing to shop at SERBAA boutique. We're delighted to have served you and hope your selected fashion items bring joy and confidence to every step you take. Your support means the world to us, and we can't wait to welcome you back to our offline SERBAA store with our latest stunning collections. See you again at SERBAA!"</p>
+    </div>
+
+    <div class="mediasosial text-center">
+        <a href="#"><i data-feather="instagram"></i></a>
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="facebook"></i></a>
+        <a href="#"><i data-feather="mail"></i></a>
+        <a href="#"><i data-feather="phone"></i></a>
+      </div>
+
+    <div class="akhirtentang">
+      <div class="item">
+        <img src="img/gambar3.jpg" alt="" />
+        <div class="text">SERBAA</div>
+      </div>
+      <div class="item">
+        <img src="img/gambar3.jpg" alt="" />
+        <div class="text">SERBAA</div>
+      </div>
+      <div class="item">
+        <img src="img/gambar3.jpg" alt="" />
+        <div class="text">SERBAA</div>
+      </div>
+    </div>
+
+    <script src="js/serbaa2.js"></script>
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
